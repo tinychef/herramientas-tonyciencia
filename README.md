@@ -59,6 +59,7 @@ Lista curada de herramientas de IA, automatización, marketing y productividad q
 - **[Dify](https://affiliate.dify.ai/ehm5uywvxx1s)** — Plataforma para crear apps y agentes con LLMs sin mucho código.
 - **[Emergent](https://get.emergent.sh/qh22mu56q2fj)** — Construye apps completas describiendo lo que quieres en lenguaje natural.
 - **[Gamma](https://try.gamma.app/wupcgyzfekir)** — Genera presentaciones y documentos con IA en minutos.
+- **[Lovable](https://lovable.dev/?via=app-ai)** — El líder del "vibe coding": genera tu app completa con auth y base de datos incluidos.
 - **[PopAi](https://01aipteltd.pxf.io/c/6249333/3106551/38580)** — Asistente IA todo-en-uno para documentos, slides y chat.
 - **[WebCatalog](https://try.webcatalog.io/h8kuam5b12qt)** — Convierte cualquier web en app de escritorio.
 
@@ -204,6 +205,6 @@ Lista curada de herramientas de IA, automatización, marketing y productividad q
 
 ---
 
-Total: **127 herramientas** across PartnerStack, Impact y Awin.
+Total: **128 herramientas** across PartnerStack, Impact, Awin y referidos directos.
 
 Generado y mantenido automáticamente desde el sistema de gestión de afiliados de TonyCiencia.
